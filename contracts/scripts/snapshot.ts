@@ -44,7 +44,7 @@ async function main() {
       console.error(`查询 ${fromBlock} 到 ${toBlock} 区块出错 等待重试`);
       console.log(e)
       // 这地方会有一个报错 如果时间比较久 ProviderError: History has been pruned for this block. To remove restrictions, order a dedicated full node here: https://www.allnodes.com/bnb/host
-      // 如果你必须查很久以前的数据，你需要一个 归档节点 (Archive Node)。归档节点保存了从创世区块开始的所有历史数据。 如果你必须查很久以前的数据（比如你在做一个真实的空投项目），你需要一个 归档节点 (Archive Node)。归档节点保存了从创世区块开始的所有历史数据。
+      // 如果你必须查很久以前的数据，你需要一个 归档节点 (Archive Node)。归档节点保存了从创世区块开始的所有历史数据。 
       await new Promise((r) => setTimeout(r, 1000));
       continue;
     }
